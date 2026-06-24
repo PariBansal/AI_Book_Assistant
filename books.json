@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Atomic Habits",
+    "description": "Build good habits and break bad habits through small daily improvements. Focuses on habit formation, consistency, identity-based habits, and long-term self-improvement."
+  },
+  {
+    "title": "Deep Work",
+    "description": "Learn how to focus deeply, eliminate distractions, and produce high-quality work in a distracted world."
+  },
+  {
+    "title": "The Power of Habit",
+    "description": "Explains the science of habits, habit loops, behavior change, and how habits influence personal and professional success."
+  },
+  {
+    "title": "Essentialism",
+    "description": "Focus on what truly matters, eliminate distractions, and prioritize meaningful work and life decisions."
+  },
+  {
+    "title": "Make Time",
+    "description": "Practical strategies to design your day intentionally, improve focus, reduce distractions, and achieve meaningful goals."
+  },
+  {
+    "title": "Think and Grow Rich",
+    "description": "A personal development and success book focusing on mindset, goal setting, persistence, and achieving financial success."
+  },
+  {
+    "title": "Rich Dad Poor Dad",
+    "description": "Teaches financial literacy, investing, wealth building, entrepreneurship, and money management."
+  },
+  {
+    "title": "The 7 Habits of Highly Effective People",
+    "description": "A guide to personal effectiveness, leadership, productivity, communication, and long-term success."
+  },
+  {
+    "title": "Start With Why",
+    "description": "Explains leadership, motivation, purpose-driven work, and how successful organizations inspire action."
+  },
+  {
+    "title": "Can't Hurt Me",
+    "description": "A motivational book about mental toughness, discipline, resilience, overcoming obstacles, and personal growth."
+  },
+  {
+    "title": "The Psychology of Money",
+    "description": "Explores how people think about money, investing, wealth, financial behavior, and long-term financial decisions."
+  },
+  {
+    "title": "Zero to One",
+    "description": "Focuses on startups, innovation, entrepreneurship, technology, and creating unique value in business."
+  },
+  {
+    "title": "The Lean Startup",
+    "description": "Teaches startup development, rapid experimentation, product validation, and customer-focused innovation."
+  },
+  {
+    "title": "Clean Code",
+    "description": "Best practices for writing readable, maintainable, efficient, and professional software code."
+  },
+  {
+    "title": "The Pragmatic Programmer",
+    "description": "A software engineering guide covering coding practices, problem-solving, career growth, and programming principles."
+  }
+]
